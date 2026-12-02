@@ -1,4 +1,4 @@
-# Capa-do-album
+# Capa do álbum
 
 <img width="2632" height="2160" alt="Capa do Album" src="https://github.com/user-attachments/assets/db2b9a08-8056-4143-8227-801dcd8102fb" />
 
